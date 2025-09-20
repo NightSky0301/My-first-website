@@ -1,0 +1,98 @@
+<!DOCTYPE html> – defines the document type
+<html></html> – root element of an HTML page
+<head></head> – contains metadata, links, scripts, styles
+<title></title> – sets the page title (appears in browser tab)
+<meta> – defines metadata (charset, viewport, etc.)
+<link> – links external resources (CSS, favicon)
+<style></style> – internal CSS styles
+<script></script> – JavaScript code or external file
+
+<body></body> – main content of the page
+
+<header></header> – top section / intro content
+<nav></nav> – navigation links
+<main></main> – main content (one per page)
+<section></section> – thematic grouping of content
+<article></article> – self-contained article/post
+<aside></aside> – side content (sidebar, notes)
+<footer></footer> – footer section
+
+<h1></h1> to <h6></h6> – headings (h1 = largest, h6 = smallest)
+<p></p> – paragraph of text
+<span></span> – inline container for text
+<div></div> – block container (divides layers)
+<br> – line break
+<hr> – horizontal rule / thematic break
+
+<a></a> – hyperlink
+<img> – image
+<figure></figure> – groups media with caption
+<figcaption></figcaption> – caption for figure/image
+
+<ul></ul> – unordered list (bullets)
+<ol></ol> – ordered list (numbers)
+<li></li> – list item
+<dl></dl> – description list
+<dt></dt> – description term
+<dd></dd> – description detail
+
+<table></table> – table
+<tr></tr> – table row
+<td></td> – table cell (data)
+<th></th> – table header cell
+<thead></thead> – table head section
+<tbody></tbody> – table body section
+<tfoot></tfoot> – table footer section
+<caption></caption> – table title/caption
+<colgroup></colgroup> – group of table columns
+<col> – column definition
+
+<form></form> – form container
+<input> – input field (text, password, checkbox, etc.)
+<textarea></textarea> – multi-line text input
+<select></select> – dropdown list
+<option></option> – option inside select
+<optgroup></optgroup> – group of options
+<label></label> – label for a form control
+<button></button> – clickable button
+<fieldset></fieldset> – groups related form controls
+<legend></legend> – caption for fieldset
+
+<iframe></iframe> – embed another page
+<embed> – embed external resource (e.g. Flash, PDF)
+<object></object> – embed multimedia/object
+<param> – parameters for <object>
+
+<audio></audio> – embed audio
+<video></video> – embed video
+<source> – media source (inside audio/video)
+<track> – captions/subtitles for video
+
+<canvas></canvas> – drawing surface for JS
+<svg></svg> – scalable vector graphics
+
+<code></code> – inline code
+<pre></pre> – preformatted text (keeps spacing)
+<kbd></kbd> – keyboard input
+<samp></samp> – program output
+<var></var> – variable
+<cite></cite> – citation
+<blockquote></blockquote> – block quotation
+<q></q> – inline quotation
+<abbr></abbr> – abbreviation
+<time></time> – date/time
+
+<strong></strong> – important text (bold by meaning)
+<b></b> – bold (visual only)
+<em></em> – emphasized text (italic by meaning)
+<i></i> – italic (visual only)
+<u></u> – underline
+<mark></mark> – highlighted text
+<small></small> – small print
+
+<details></details> – collapsible disclosure widget
+<summary></summary> – visible heading for <details>
+<dialog></dialog> – popup dialog box
+
+<noscript></noscript> – content shown if JS disabled
+<template></template> – reusable HTML fragment

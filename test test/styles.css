@@ -1,0 +1,97 @@
+.Songslist {
+    background-color: #d7d7d7;
+    font-style: italic;
+    padding: 10px;
+    border-radius: 50px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    border-width: 800px;
+    color: rgb(255, 0, 0);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    
+}
+
+.header {
+    font-size: 20px;
+    font-style: italic;
+    color: #e21212;
+    margin-bottom: 10px;
+}
+
+h1 {
+    font-size: 2em;
+    font-style: italic;
+    color: #00f23c;
+    margin-bottom: 10px;
+    text-align: center;
+    border: #f60000;
+    border-style: solid;
+    background-color: #c24040;
+    border-width: 5px;
+    border-radius: 30px;
+}
+
+p {
+    font-size: 1.2em;
+    color: #0ef80e;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+body {
+    background-image: url('Jpgs & mp3/spectrum.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+button {
+    background-color: #6106e0;
+    color: #fff;
+    border: none;
+    padding: 10px 24px;
+    border-radius: 8px;
+    font-size: 1em;
+    cursor: pointer;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.12);
+    transition: background 0.2s;
+    
+}
+
+button:hover {
+    background-color: #4a049c;
+}
+
+header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.S1, .S2, .S3, .S4, .S5 {
+    background-color: #00f23c;
+    margin: 20px auto;
+    padding: 15px;
+    border-radius: 50px;
+    max-width: 300px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border: 2px solid #c70000;
+    text-align: center;
+    font-size: 1.5em;
+    font-family: fantasy;
+}
+
+.song-list {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.controls {
+    display: block;
+    margin: 20px auto;
+    border-style: solid;
+    border-color: #e21212;
+}
